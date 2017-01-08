@@ -1,0 +1,3 @@
+# generator-restgoose `FAQs`
+
+WIP
