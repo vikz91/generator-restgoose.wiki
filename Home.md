@@ -1,3 +1,5 @@
 Welcome to the generator-restgoose wiki!
 
-This `home` page serves as an index for all the links.
+
+
+[![Generator-Restgoose in 5 mins or so](http://img.youtube.com/vi/xxMc1eJzLXQ/0.jpg)](https://www.youtube.com/watch?v=xxMc1eJzLXQ "Generator-Restgoose in 5 mins or so...")
